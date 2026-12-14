@@ -683,11 +683,11 @@ $$= 6 + 8 - 3 = 11$$
 
 Berikut adalah beberapa dokumentasi kegiatan perkuliahan yang memperlihatkan pembahasan materi fungsi multivariabel dan penerapan turunan parsial:
 
-![Contoh perhitungan turunan parsial di papan tulis](/asset/images/week9_1.jpeg)
+![Contoh perhitungan turunan parsial di papan tulis](/assets/images/week9_1.jpeg)
 
-![Penjelasan notasi fungsi dua variabel dan perhitungan nilai pada suatu titik](/asset/images/week9_2.jpeg)
+![Penjelasan notasi fungsi dua variabel dan perhitungan nilai pada suatu titik](/assets/images/week9_2.jpeg)
 
-![Pembahasan domain fungsi dan definisi limit pada turunan parsial](/asset/images/week9_3.jpeg)
+![Pembahasan domain fungsi dan definisi limit pada turunan parsial](/assets/images/week9_3.jpeg)
 
 ## Refleksi Pembelajaran
 

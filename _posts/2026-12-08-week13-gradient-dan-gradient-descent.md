@@ -297,9 +297,9 @@ Dari proses tersebut, diperoleh urutan perubahan nilai $-3 \to -2{,}7 \to -2{,}4
 
 Dokumentasi kegiatan pembelajaran yang memperlihatkan perhitungan Gradient Ascent satu variabel dan Gradient Descent pada fungsi multivariabel di papan tulis:
 
-![Contoh perhitungan Gradient Ascent pada fungsi kuadrat di papan tulis](/asset/images/week13_1.jpeg)
+![Contoh perhitungan Gradient Ascent pada fungsi kuadrat di papan tulis](/assets/images/week13_1.jpeg)
 
-![Proses perhitungan iterasi Gradient Descent untuk tiga variabel](/asset/images/week13_2.jpeg)
+![Proses perhitungan iterasi Gradient Descent untuk tiga variabel](/assets/images/week13_2.jpeg)
 
 ## Refleksi Pembelajaran
 

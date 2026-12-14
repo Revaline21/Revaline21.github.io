@@ -234,9 +234,9 @@ $$\lim_{x \to 1} \frac{(\sqrt{x+3} - 2)(\sqrt{x+3} + 2)}{(x - 1)(\sqrt{x+3} + 2)
  
 Dua foto berikut merekam pembahasan limit kiri dan kanan pada fungsi bersyarat:
  
-![Contoh limit fungsi bersyarat di papan tulis](/asset/images/week2_1.jpeg)
+![Contoh limit fungsi bersyarat di papan tulis](/assets/images/week2_1.jpeg)
  
-![Langkah penyelesaian limit kiri dan kanan](/asset/images/week2_2.jpeg)
+![Langkah penyelesaian limit kiri dan kanan](/assets/images/week2_2.jpeg)
  
 ## Refleksi
  

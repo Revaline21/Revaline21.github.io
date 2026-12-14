@@ -246,9 +246,9 @@ Bagian dalam menghasilkan $6x(x^2 + 1)^2 - 4x$, yang kemudian dikalikan dengan $
 
 Berikut adalah dokumentasi papan tulis yang berisi pembahasan mengenai aturan rantai bertingkat dan penggunaan notasi Leibniz:
 
-![Penerapan aturan rantai bertingkat pada fungsi komposisi](/asset/images/week6_1.jpeg)
+![Penerapan aturan rantai bertingkat pada fungsi komposisi](/assets/images/week6_1.jpeg)
 
-![Notasi Leibniz dan contoh soal aturan rantai](/asset/images/week6_2.jpeg)
+![Notasi Leibniz dan contoh soal aturan rantai](/assets/images/week6_2.jpeg)
 
 ## Cerita dan Renungan
 

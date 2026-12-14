@@ -160,9 +160,9 @@ Kuncinya, di setiap titik sambungan limit kiri dan limit kanan harus bertemu.
  
 Foto-foto ini diambil saat membahas domain komposisi dan invers komposisi dalam sesi persiapan ujian:
  
-![Pembahasan domain fungsi komposisi di kelas](/asset/images/week3_1.jpeg)
+![Pembahasan domain fungsi komposisi di kelas](/assets/images/week3_1.jpeg)
  
-![Pembahasan invers fungsi komposisi di papan tulis](/asset/images/week3_2.jpeg)
+![Pembahasan invers fungsi komposisi di papan tulis](/assets/images/week3_2.jpeg)
  
 ## Refleksi
  

@@ -273,9 +273,9 @@ $$f(3) = 3^2 = 9 \implies g(f(3)) = g(9) = 9 + 2 = 11$$
 
 Dua foto ini mengabadikan diskusi komposisi dan invers saat perkuliahan:
 
-![Catatan diskusi fungsi komposisi di kelas](/asset/images/week1_1.jpeg)
+![Catatan diskusi fungsi komposisi di kelas](/assets/images/week1_1.jpeg)
 
-![Catatan latihan fungsi invers di papan tulis](/asset/images/week1_2.jpeg)
+![Catatan latihan fungsi invers di papan tulis](/assets/images/week1_2.jpeg)
 
 ## Refleksi 
 

@@ -193,11 +193,11 @@ Mengisi $h = 0$ sejak awal membuat kita membagi nol dengan nol. Faktor $h$ di pe
 
 Foto catatan kuliah tentang definisi turunan, notasi Leibniz, dan penurunan fungsi dasar:
 
-![Definisi turunan melalui limit dan notasi dy/dx](/asset/images/week5_1.jpeg)
+![Definisi turunan melalui limit dan notasi dy/dx](/assets/images/week5_1.jpeg)
 
-![Penurunan fungsi kuadrat dan fungsi konstan di papan tulis](/asset/images/week5_2.jpeg)
+![Penurunan fungsi kuadrat dan fungsi konstan di papan tulis](/assets/images/week5_2.jpeg)
 
-![Catatan tambahan aturan dasar turunan](/asset/images/week5_3.jpeg)
+![Catatan tambahan aturan dasar turunan](/assets/images/week5_3.jpeg)
 
 ## Cerita dan Renungan
 Pada minggu kelima, saya mulai memahami bahwa setiap materi dalam kalkulus mempunyai keterkaitan satu sama lain. Materi faktorisasi dan perkalian dengan bentuk sekawan yang sebelumnya terasa cukup sulit ternyata sangat membantu dalam proses pembuktian rumus turunan menggunakan definisi limit.

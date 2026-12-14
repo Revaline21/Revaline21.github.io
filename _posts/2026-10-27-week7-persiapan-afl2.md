@@ -154,19 +154,19 @@ Sebuah robot bergerak pada lintasan lurus dengan fungsi posisi yang dinyatakan s
 
 Berikut merupakan dokumentasi kegiatan pembelajaran yang berisi catatan penjelasan dan penyelesaian kisi-kisi AFL 2 secara bertahap di papan tulis:
 
-![Pembahasan turunan 1/x^2 menggunakan definisi limit](/asset/images/week7_1.jpeg)
+![Pembahasan turunan 1/x^2 menggunakan definisi limit](/assets/images/week7_1.jpeg)
 
 _Penjelasan proses penggunaan definisi limit untuk memperoleh turunan fungsi g(x) = 1/x², yaitu -2/x³._
 
-![Mengubah bentuk akar dan pecahan menjadi eksponen](/aasset/images//week7_2.jpeg)
+![Mengubah bentuk akar dan pecahan menjadi eksponen](/aassets/images//week7_2.jpeg)
 
 _Proses mengonversi bentuk akar dan pecahan ke dalam bentuk pangkat xⁿ sebelum menerapkan aturan turunan._
 
-![Memisahkan fungsi dalam, antara, dan luar](/asset/images//week7_3.jpeg)
+![Memisahkan fungsi dalam, antara, dan luar](/assets/images//week7_3.jpeg)
 
 _Pengidentifikasian tiga lapisan fungsi pada persamaan y = (2 + (x² + 1)⁵)⁵ sebelum menggunakan aturan rantai._
 
-![Hasil akhir penerapan aturan rantai](/asset/images//week7_4.jpeg)
+![Hasil akhir penerapan aturan rantai](/assets/images//week7_4.jpeg)
 
 _Langkah memasukkan kembali variabel perantara ke dalam persamaan sehingga diperoleh bentuk akhir turunan._
 

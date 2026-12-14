@@ -384,9 +384,9 @@ Karena determinannya bernilai positif dan \(f_{xx} > 0\), titik \((2,3)\) termas
 
 Dokumentasi materi yang dibahas selama perkuliahan mengenai titik kritis dan penerapan Matriks Hessian:
 
-![Pembahasan mengenai titik kritis dan Matriks Hessian](/asset/images/week10_1.jpeg)
+![Pembahasan mengenai titik kritis dan Matriks Hessian](/assets/images/week10_1.jpeg)
 
-![Materi pengujian menggunakan turunan parsial orde kedua](/asset/images/week10_2.jpeg)
+![Materi pengujian menggunakan turunan parsial orde kedua](/assets/images/week10_2.jpeg)
 
 ## Refleksi Pembelajaran
 
