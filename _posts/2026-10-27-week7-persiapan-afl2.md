@@ -158,7 +158,7 @@ Berikut merupakan dokumentasi kegiatan pembelajaran yang berisi catatan penjelas
 
 _Penjelasan proses penggunaan definisi limit untuk memperoleh turunan fungsi g(x) = 1/x², yaitu -2/x³._
 
-![Mengubah bentuk akar dan pecahan menjadi eksponen](/aassets/images//week7_2.jpeg)
+![Mengubah bentuk akar dan pecahan menjadi eksponen](/assets/images//week7_2.jpeg)
 
 _Proses mengonversi bentuk akar dan pecahan ke dalam bentuk pangkat xⁿ sebelum menerapkan aturan turunan._
 
@@ -170,8 +170,7 @@ _Pengidentifikasian tiga lapisan fungsi pada persamaan y = (2 + (x² + 1)⁵)⁵
 
 _Langkah memasukkan kembali variabel perantara ke dalam persamaan sehingga diperoleh bentuk akhir turunan._
 
-## Refleksi Pe
-
+## Refleksi
 Melalui latihan terpadu sebagai persiapan menghadapi AFL 2, saya memahami bahwa setiap konsep turunan yang telah dipelajari mempunyai keterkaitan dan dapat digunakan bersama untuk menyelesaikan berbagai permasalahan. Dalam pengerjaan soal aljabar, saya menyadari pentingnya mengubah bentuk akar dan pecahan menjadi bentuk eksponen negatif maupun pecahan terlebih dahulu sebelum melakukan proses penurunan. Cara tersebut membantu membuat perhitungan lebih terstruktur dan mengurangi kemungkinan terjadinya kesalahan dibandingkan langsung menurunkan bentuk awalnya.
 
 Selain itu, pembahasan mengenai optimasi luas dan kinematika robot memberikan pemahaman bahwa hasil perhitungan kalkulus tidak cukup hanya dilihat dari angka yang diperoleh. Hasil tersebut juga perlu dihubungkan dengan kondisi nyata. Sebagai contoh, tanda negatif pada kecepatan dapat menunjukkan arah pergerakan benda, sedangkan nilai nol pada percepatan menggambarkan kondisi perubahan kecepatan pada suatu waktu tertentu.
